@@ -1,0 +1,42 @@
+360 MANAGEMENT WEBSITE — SIMPLE WORKING VERSION
+
+This version uses plain HTML, CSS and JavaScript. It does NOT require npm install,
+React, Vite, Firebase SDK setup or any package downloads just to preview the website.
+
+OPEN IN VS CODE
+1. Extract this ZIP.
+2. Open the extracted "360-management-website-fixed" folder in VS Code.
+3. Open index.html.
+4. Install the "Live Server" extension if you do not already have it.
+5. Right-click index.html > Open with Live Server.
+
+You can also double-click index.html to preview it, although Live Server is recommended.
+
+FIREBASE HOSTING
+1. Install Node.js LTS on your computer.
+2. Open a terminal in this project folder.
+3. Run: npm install -g firebase-tools
+4. Run: firebase login
+5. Run: firebase init hosting
+6. Select your existing Firebase project.
+7. Set the public directory to: .
+8. Configure as a single-page app: No (this is a normal static site).
+9. Do not overwrite index.html.
+10. Run: firebase deploy --only hosting
+
+CONTACT FORM
+The form opens the visitor's email application and prepares a message to
+contact@360management.lk. It does not save submissions to a database.
+For database storage, configure a secure Firebase backend / Cloud Function
+and anti-spam protection before production launch.
+
+DESIGN ASSETS
+The supplied PDF is a flattened design reference, not the original separate
+image/logo files. The hero background and brand/client logos are placeholders.
+Add the approved original hero image at:
+public/assets/hero-team.jpg
+Replace the text-based logo marks with official logo image files when available.
+
+CONTENT REVIEW
+The PDF reference includes figures and testimonials. Verify the current numbers,
+client names and testimonial permissions before publishing publicly.
